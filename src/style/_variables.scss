@@ -1,0 +1,48 @@
+
+:root{
+  // --gap: 30px; /*отступ margin-right*/
+  --containerMaxWidth: 1310px;
+
+  // Text
+  --color_black: #333;
+  --color_gray: #999;
+  --color_gray_light: #f6f6f6;
+  --color_md_gray: #eaeaea;
+  --color_md_shade: #666;
+  --color_primary: #a65cf0;
+  --color_primary_light: #c998fb;
+  --color_primary_shade: #7033ac;
+  --color_pink_violet: #ebd1ff;
+  --color_secondary: #ff862f;
+  --color_secondary_light: #ffbd59;
+  --color_secondary_shade: #bb370e;
+  --color_bone: #fff5d1;
+  --color_gold: #d5b986;
+
+
+  --color_light: #fff;
+}
+
+$containerMaxWidth: 1320px;
+$greedGutter: 30px;
+
+$colorText: #202020;
+$colorTextLight: #fff;
+$colorTextGrey: #cacaca;
+$colorTextGreyDark: #999;
+$colorTextGreyLight: #E9E9E9;
+$colorTextRude: #ff6e30;
+
+// BackGround
+$colorBackground: #202020;
+$colorBackgroundLight: #fff;
+$colorBackgroundCloudy: rgba(32, 32, 32, 0.85);
+$colorBackgroundGreyDark: #999;
+$colorBackgroundGreyLight: #E9E9E9;
+$colorBackgroundRude: #ff6e30;
+$colorBackgroundNight: #4A4A4A;
+
+//focus hover active
+$colorBackgroundHover: #BC572B;
+$colorTextActive: #CE4307;
+$colorBtnBgActive: #CE4307;

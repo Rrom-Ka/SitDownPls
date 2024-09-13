@@ -1,0 +1,111 @@
+.collection {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-image: url("./img/collection/new_collection.jpg");
+  @media (min-resolution: 2dppx) {
+    background-image: url("./img/collection/new_collection_2x.jpg");
+  }
+
+  &__container {
+    padding-top: 153px;
+    padding-bottom: 151px;
+  }
+
+  &__content {
+    flex-direction: column;
+    align-items: baseline;
+    max-width: 508px;
+  }
+
+  &__title {
+    margin: 0;
+    font-family: "Playfair Display", sans-serif;
+    font-weight: 900;
+    font-size: 60px;
+    line-height: 122%;
+    color: var(--color_gold);
+  }
+
+  &__descr {
+    margin: 0;
+    margin-bottom: 49px;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 120%;
+    color: var(--color_light);
+  }
+
+  &__link {
+    padding: 22px 32px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    color: var(--color_light);
+  }
+}
+
+@media (max-width: 1024px) {
+  .collection {
+
+    background-image: url("./img/collection/new_collection-1024.jpg");
+    @media (min-resolution: 2dppx) {
+      background-image: url("./img/collection/new_collection_2x-1024.jpg");
+    }
+
+    &__container {
+      padding-bottom: 150px;    }
+
+    &__descr {
+      line-height: 120%;
+      margin-bottom: 49px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .collection {
+
+    background-image: url("./img/collection/new_collection-768.jpg");
+    @media (min-resolution: 2dppx) {
+      background-image: url("./img/collection/new_collection_2x-768.jpg");
+    }
+
+    &__container {
+      padding-left: 36px;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .collection {
+    background-position: top;
+    background-size: contain;
+    background-image: url("./img/collection/new_collection-320.jpg");
+    @media (min-resolution: 2dppx) {
+      background-image: url("./img/collection/new_collection_2x-320.jpg");
+    }
+
+    &__container {
+      padding-left: 12px;
+    padding-top: 32px;
+    padding-bottom: 50px;
+    }
+
+    &__title {
+      font-size: 24px;
+    }
+
+    &__descr {
+      margin-bottom: 143px;
+      max-width: 225px;
+      font-size: 16px;
+    }
+
+    &__link {
+      width: 100%;
+    text-align: center;
+    }
+  }
+}
+

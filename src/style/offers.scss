@@ -1,0 +1,182 @@
+.offers {
+  padding-top: 70px;
+  padding-bottom: 35px;
+  // padding: 70px 0;
+
+  &__list {
+    grid-template-rows: 511px;
+  }
+
+  &__item {
+    // flex-direction: column;
+
+    &-small {
+      grid-column: span 3;
+    }
+
+    &-large {
+      grid-column: span 6;
+    }
+
+    &-4,
+    &-5,
+    &-6 {
+      display: none;
+    }
+  }
+
+
+
+  & .article {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: baseline;
+    // padding: 30px;
+    padding-bottom: 26px;
+    // padding-top: 72px;
+    height: 100%;
+    background-color: var(--color_gray_light);
+    border-radius: 10px;
+
+    &__mark {
+      position: absolute;
+      left: -4px;
+      top: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      // padding: 11px 0 10px 20px;
+      width: 92px;
+      height: 34px;
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 100%;
+      color: var(--color_light);
+      z-index: 1;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 4px;
+        width: 92px;
+        height: 34px;
+        background-image: url("./img/sprite.svg#markOffers");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position-x: center;
+        background-position-y: center;
+        z-index: -1;
+      }
+
+    }
+
+    &__cartton {
+      align-self: center;
+      margin-bottom: 13px;
+
+      &-5 {
+        margin-bottom: 53px;
+      }
+    }
+
+    &__title {
+      margin: 0;
+      margin-bottom: 21px;
+      max-width: 225px;
+      min-height: 62px;
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 130%;
+      color: var(--color_black);
+    }
+
+    &__wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      padding: 0 30px;
+      width: 100%;
+    }
+
+    &__price {
+      flex-direction: row;
+      // justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 24px;
+      // width: 204px;
+
+      &-discount {
+        margin: 0;
+        margin-right: 30px;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 130%;
+        color: var(--color_secondary);
+      }
+
+      &-old {
+        margin: 0;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 130%;
+        text-decoration: line-through;
+        color: var(--color_gray);
+      }
+
+    }
+
+    &__btn {
+      margin-bottom: 5px;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .offers {
+
+    &__item-2 {
+      grid-column: span 3;
+
+      & .article__wrap-cartton {
+        display: none;
+      }
+      & .article__cartton {
+        margin-bottom: 46px;
+      }
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .offers {
+
+    &__item-3 {
+      display: none;
+    }
+  }
+}
+
+@media (max-width:767px) {
+  .offers {
+
+    &__list {
+      grid-template-rows: repeat(6, 511px);
+      grid-row-gap: 24px;
+    }
+
+    &__item {
+      grid-column: span 6;
+
+      &-3,
+      &-4,
+      &-5,
+      &-6 {
+        display: list-item;
+      }
+
+    }
+  }
+}

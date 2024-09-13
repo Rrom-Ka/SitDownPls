@@ -1,0 +1,256 @@
+.categories {
+
+  &__container {
+    padding-top: 70px;
+  }
+
+  &__list {
+    grid-template-rows: 511px 405px;
+    grid-row-gap: 32px;
+  }
+
+  &__item {
+    display: inherit;
+  }
+
+  &__item-large {
+    grid-column: span 6;
+  }
+
+  &__item-small {
+    grid-column: span 4;
+  }
+
+  & .article {
+    padding: 30px 0 32px 0;
+    height: 100%;
+    border-radius: 10px;
+    background-color: var(--color_gray_light);
+
+    &__wrap {
+      flex-direction: column;
+      align-items: baseline;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    &__list {
+      align-items: center;
+      margin-bottom: 15px;
+      padding-left: 30px;
+      font-size: 0;
+    }
+
+    &__item:not(:last-child) {
+      margin-right: 30px;
+    }
+
+    &__link {
+      display: inline-block;
+      vertical-align: text-top;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 120%;
+      color: var(--color_gray);
+    }
+
+    &__inner {
+      margin-bottom: 33px;
+    }
+
+    &__title {
+      margin: 0;
+      // margin-bottom: 33px;
+      padding-left: 30px;
+      font-weight: 400;
+      font-size: 24px;
+      color: var(--color_black);
+
+      &-svg {
+        display: none;
+      }
+    }
+
+    &__cartoon {
+      margin-bottom: 24px;
+    }
+
+    &__catalog {
+      align-items: end;
+      padding-left: 30px;
+
+      &-link {
+        margin-right: 5px;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 120%;
+        color: var(--color_primary);
+      }
+
+      &-svg {
+        width: 22px;
+        height: 22px;
+      }
+    }
+  }
+
+  & .article-5 .article__item:not(:last-child) {
+    margin-right: 43px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .categories {
+
+    &__list {
+      grid-template-rows: 511px 511px;
+    }
+
+    &__item-small {
+      grid-column: span 3;
+    }
+
+    &__item-2 {
+      grid-column: span 3;
+      order: 1;
+    }
+
+    &__item-5 {
+      order: 3;
+    }
+
+    & .article {
+      padding-bottom: 31px;
+    }
+
+    & .article__list {
+      margin-bottom: 8px;
+    }
+
+    & .article-1 .article__list {
+      margin-bottom: 14px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .categories {
+
+    &__list {
+      grid-template-rows: 511px 511px 511px;
+    }
+
+    &__item-4 {
+      order: 2;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .categories {
+
+    &__container {
+      padding-top: 20px;
+    }
+
+    &__list {
+      grid-template-rows: 332px 206px 206px;
+      grid-row-gap: 32px;
+    }
+
+    &__item {
+
+      &-2,
+      &-3,
+      &-4,
+      &-5 {
+        grid-column: span 3;
+      }
+    }
+
+    & .article__inner {
+      margin-bottom: 15px;
+  }
+
+    & .article-1 .article__list {
+      margin-bottom: 14px;
+    }
+
+    & .article-1 .article__item:not(:last-child) {
+      margin-right: 21px;
+    }
+
+    & .article {
+      &-2,
+      &-3,
+      &-4,
+      &-5 {
+
+        padding-top: 16px;
+
+        & .article__list {
+          flex-direction: column;
+          align-items: baseline;
+          margin-bottom: 6px;
+          padding-left: 16px;
+        }
+
+        & .article__item:not(:last-child) {
+          line-height: 50%;
+          // margin-right: 0;
+        }
+
+        & .article__title {
+          padding-left: 16px;
+          font-size: 16px;
+          line-height: 107%;
+        }
+
+        & .article__link {
+          font-size: 10px;
+        }
+
+      }
+    }
+
+    & .article {
+
+      padding-bottom: 12px;
+
+      &__list {
+        // flex-wrap: wrap;
+      }
+
+      &__item:not(:last-child) {
+        margin-right: 0px;
+        // font-size: 0;
+      }
+
+      &__title {
+        margin-bottom: 0;
+      }
+
+      &__cartoon {
+        display: inline-block;
+        margin-bottom: 0;
+        order: 1;
+      }
+
+      &__catalog {
+        display: none;
+        // margin-top: -22px;
+        // margin-bottom: 17px;
+        // padding-left: 128px;
+
+
+        // &-link {
+        //   display: none;
+        // }
+      }
+    }
+
+    & .article-5 .article__item:not(:last-child) {
+      margin-right: 0;
+    }
+  }
+}

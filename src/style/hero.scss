@@ -1,0 +1,101 @@
+.hero {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-image: url("./img/hero/hero.jpg");
+
+  @media (min-resolution: 2dppx) {
+    background-image: url("./img/hero/hero_2x.jpg");
+  }
+
+  &__container {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  &__content {
+    flex-direction: column;
+    align-items: baseline;
+    max-width: 496px;
+  }
+
+  &__title {
+    margin: 0;
+    margin-bottom: 49px;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 136%;
+    color: var(--color_gray);
+  }
+
+  &__btn {
+    padding: 22px 50px;
+    font-weight: 700;
+  }
+}
+
+@media (max-width: 1200px) {
+
+  .hero {
+
+    background-image: url("./img/hero/hero-1024.jpg");
+
+    @media (min-resolution: 2dppx) {
+      background-image: url("./img/hero/hero_2x-1024.jpg");
+    }
+
+    &__container {
+      padding-top: 81px;
+    }
+  }
+}
+
+
+@media (max-width: 992px) {
+
+  .hero {
+
+    background-image: url("./img/hero/hero-768.jpg");
+
+    @media (min-resolution: 2dppx) {
+      background-image: url("./img/hero/hero_2x-768.jpg");
+    }
+
+    &__container {
+      padding-top: 80px;
+    }
+  }
+}
+
+@media (max-width:576px) {
+
+  .hero {
+
+    background-position: top;
+    background-size: 100%;
+    // background-size: cover;
+    background-image: url("./img/hero/hero-320.jpg");
+
+    @media (min-resolution: 2dppx) {
+      background-image: url("./img/hero/hero_2x-320.jpg");
+    }
+
+    &__container {
+      padding-top: 31px;
+      padding-bottom: 0;
+    }
+
+    &__content {
+      align-items: stretch;
+      // max-width: 375px;
+      max-width: none;
+    }
+
+    &__title {
+      margin-bottom: 156px;
+      padding-left: 17px;
+      max-width: 220px;
+      font-size: 20px;
+    }
+  }
+}

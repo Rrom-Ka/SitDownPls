@@ -1,0 +1,248 @@
+.fos {
+
+  &__container {
+    padding-bottom: 70px;
+    background-repeat: no-repeat;
+
+    // background-position-x: 671px;
+    // background-position-y: 60px;
+
+    background-position-x: 98%;
+    background-position-y: 38%;
+
+    background-size: 47.6%;
+    background-image: url("./img/fos/fos.png");
+
+    @media (min-resolution: 2dppx) {
+      background-image: url("./img/fos/fos_2x.png");
+    }
+  }
+
+
+
+  &__wrap {
+    grid-column: span 6;
+    flex-direction: column;
+    align-items: baseline;
+  }
+
+  &__title {
+    margin-bottom: 10px;
+  }
+
+  &__descr {
+    margin: 0;
+    margin-bottom: 16px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 132%;
+    color: var(--color_md_shade);
+  }
+
+  &__form {
+    flex-direction: column;
+    align-items: baseline;
+    width: 100%;
+  }
+
+  &__label {
+    margin-bottom: 30px;
+    width: 100%;
+
+    &-email {
+      margin-bottom: 32px;
+    }
+  }
+
+  &__input {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--color_gray_light);
+    padding: 18px 0 17px 18px;
+
+    &::placeholder {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 100%;
+      color: var(--color_gray);
+    }
+  }
+
+  &__btn {
+    padding: 19px 35px;
+    margin-bottom: 12px;
+    font-weight: 600;
+
+  }
+
+
+  //check
+  &__checkbox {
+
+
+
+    &-label {
+      position: relative;
+      margin-bottom: 0;
+      padding-left: 22px;
+      font-family: "Open Sans", sans-serif;
+      font-style: normal;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 100%;
+      letter-spacing: .7px;
+      color: var(--color_black);
+      cursor: pointer;
+    }
+
+    &-label:not(:last-child) {
+      margin-bottom: 20px;
+    }
+
+    &-input {
+      display: none;
+    }
+
+    &-link {
+      font-family: "Open Sans", sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      letter-spacing: 0.4px;
+      text-decoration: underline;
+      text-decoration-skip-ink: none;
+      color: #a65cf0;
+    }
+
+
+
+    &-span {
+      position: absolute;
+      top: 1px;
+      left: 0;
+      width: 14px;
+      height: 14px;
+      text-align: center;
+      border: 1px solid var(--color_gray);
+      border-radius: 2px;
+      -webkit-transition: border .3s ease;
+      -o-transition: border .3s ease;
+      transition: border .3s ease;
+    }
+
+    &-input~&-span::before {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      content: '';
+      text-align: center;
+      background-color: var(--color_primary);
+      background-image: url(./img/sprite.svg#checkbox);
+      background-repeat: no-repeat;
+      background-size: 300%;
+      background-position: center;
+      opacity: 0;
+      -webkit-transition: opacity .3s ease;
+      -o-transition: opacity .3s ease;
+      transition: opacity .3s ease;
+    }
+
+    &-input:checked~&-span {
+      border: 1px solid var(--color_primary);
+    }
+
+    &-input:checked~&-span::before {
+      opacity: 1;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .fos {
+
+    &__container {
+      // padding-bottom: 70px;
+      // background-repeat: no-repeat;
+      // background-position-x: 474px;
+      // background-position-y: 113px;
+
+      background-position-x: 92.5%;
+    background-position-y: 43%;
+
+      background-size: 50%;
+      background-image: url("./img/fos/fos-1024.png");
+
+      @media (min-resolution: 2dppx) {
+        background-image: url("./img/fos/fos_2x-1024.png");
+      }
+    }
+
+    &__wrap {
+      grid-column: span 4;
+    }
+
+    &__title {
+      margin-bottom: 11px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .fos {
+
+    &__container {
+
+      background-position-x: 87.7%;
+    background-position-y: 37%;
+      // background-position-x: 509px;
+      // background-position-y: 47px;
+      background-size: 24.4%;
+      background-image: url("./img/fos/fos-768.png");
+
+      @media (min-resolution: 2dppx) {
+        background-image: url("./img/fos/fos_2x-768.png");
+      }
+    }
+
+    &__input {
+      padding-bottom: 18px;
+    }
+
+    &__label-email {
+      margin-bottom: 29px;
+  }
+  }
+}
+
+@media (max-width: 576px) {
+
+  .fos {
+
+    &__container {
+      background-image: none;
+    }
+    &__wrap {
+      grid-column: span 6;
+    }
+
+
+
+    &__btn {
+      margin-bottom: 10px;
+    }
+
+    &__checkbox-label {
+      font-size: 12px;
+    }
+
+    &__checkbox-link {
+      font-size: 12px;
+    }
+
+    &__checkbox-span {
+      top: -1px;
+    }
+  }
+}

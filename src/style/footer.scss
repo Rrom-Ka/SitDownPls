@@ -1,0 +1,169 @@
+.footer {
+  &__top {
+    padding-top: 24px;
+    padding-bottom: 24px;
+    background-color: var(--color_md_gray);
+  }
+
+  &__right {
+    grid-column: span 2;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  &__nav {
+    grid-column: 5/span 8;
+    padding-top: 3px;
+
+    &-item {
+      display: inline-block;
+
+      &-about {
+        min-width: 84px;
+      }
+
+      &-services {
+        min-width: 154px;
+      }
+
+      &-contacts {
+        min-width: 141px;
+      }
+
+      &-partnership {
+        min-width: 128px;
+      }
+    }
+
+    &-list {
+      justify-content: space-between;
+    }
+
+    &-submenu {
+      flex-direction: column;
+
+      &-item:not(:last-child) {
+        margin-bottom: 6px;
+      }
+
+      &-title {
+        margin: 0;
+        margin-bottom: -3px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 100%;
+        color: var(--color_black);
+      }
+
+      &-link {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 100%;
+        color: var(--color_gray);
+      }
+    }
+  }
+
+  &__social {
+    font-size: 0;
+    &-link-ok {
+      margin-right: 20px;
+    }
+  }
+
+
+  &__bottom {
+    justify-content: center;
+    padding-top: 5px;
+    padding-bottom: 8px;
+
+    &-span {
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--color_gray);
+    }
+
+    & sup {
+      font-size: 100%;
+    top: 0;
+
+  }
+  }
+
+}
+
+@media (max-width: 1200px) {
+  .footer {
+    &__nav {
+      grid-column: span 7;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .footer {
+
+    &__top {
+      padding-bottom: 23px;
+    }
+
+    &__right {
+      grid-column: span 6;
+      flex-direction: row;
+      align-items: baseline;
+      margin-bottom: 21px;
+    }
+
+    &__social {
+      margin-right: 18px;
+    }
+    &__nav {
+      grid-column: span 7;
+    }
+
+    &__bottom {
+      padding-top: 7px;
+    }
+  }
+}
+
+@media (max-width: 700px) {
+  .footer {
+
+
+
+    &__right {
+      flex-direction: column;
+      align-items: center;
+      grid-column: span 6;  //!!
+      margin-bottom: 24px;
+    }
+
+    &__nav-list {
+      flex-wrap: wrap;
+    }
+
+    &__logo-link {
+      margin-bottom: 20px;
+    }
+
+    &__social {
+      margin-right: 0;
+    }
+
+    &__nav {
+      grid-column: span 6;
+    }
+
+    &__nav-item {
+      min-width: auto;
+      width: calc((100% / 2) - 9px);
+
+      &-services {
+        margin-bottom: 27px;
+      }
+    }
+
+
+  }
+}
