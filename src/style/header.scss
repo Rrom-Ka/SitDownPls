@@ -22,6 +22,21 @@
     z-index: -1;
   }
 
+  &::after {
+    display: none;
+    content: "";
+    position: absolute;
+    top: 67px;
+    background-color: transparent;
+    height: 50px;
+    width: 100%;
+    border-top: 1px solid var(--color_gray_light);
+    border-bottom: 1px solid var(--color_gray_light);
+
+
+    z-index: -1;
+  }
+
   &__phone {
     grid-area: phone;
     // grid-column: span 2;
@@ -285,6 +300,10 @@
 
     &::before {
       top: 0;
+    }
+
+    &::after {
+      display: block;
     }
 
     &__container {

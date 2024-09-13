@@ -1,14 +1,27 @@
 .hero {
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-  background-image: url("./img/hero/hero.jpg");
+  position: relative;
 
-  @media (min-resolution: 2dppx) {
-    background-image: url("./img/hero/hero_2x.jpg");
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-image: url("./img/hero/hero.jpg");
+
+    @media (min-resolution: 2dppx) {
+      background-image: url("./img/hero/hero_2x.jpg");
+    }
+
+    background-color: var(--color_gray);
   }
 
   &__container {
+    position: relative;
     padding-top: 80px;
     padding-bottom: 80px;
   }
@@ -38,10 +51,12 @@
 
   .hero {
 
-    background-image: url("./img/hero/hero-1024.jpg");
+    &::before {
+      background-image: url("./img/hero/hero-1024.jpg");
 
-    @media (min-resolution: 2dppx) {
-      background-image: url("./img/hero/hero_2x-1024.jpg");
+      @media (min-resolution: 2dppx) {
+        background-image: url("./img/hero/hero_2x-1024.jpg");
+      }
     }
 
     &__container {
@@ -55,10 +70,13 @@
 
   .hero {
 
-    background-image: url("./img/hero/hero-768.jpg");
+    &::before {
 
-    @media (min-resolution: 2dppx) {
-      background-image: url("./img/hero/hero_2x-768.jpg");
+      background-image: url("./img/hero/hero-768.jpg");
+
+      @media (min-resolution: 2dppx) {
+        background-image: url("./img/hero/hero_2x-768.jpg");
+      }
     }
 
     &__container {
@@ -71,13 +89,15 @@
 
   .hero {
 
-    background-position: top;
-    background-size: 100%;
-    // background-size: cover;
-    background-image: url("./img/hero/hero-320.jpg");
+    &::before {
+      height: 210px;
+      background-position: bottom;
+      background-image: url("./img/hero/hero-320.jpg");
 
-    @media (min-resolution: 2dppx) {
-      background-image: url("./img/hero/hero_2x-320.jpg");
+      @media (min-resolution: 2dppx) {
+        background-image: url("./img/hero/hero_2x-320.jpg");
+      }
+
     }
 
     &__container {
@@ -87,7 +107,6 @@
 
     &__content {
       align-items: stretch;
-      // max-width: 375px;
       max-width: none;
     }
 
