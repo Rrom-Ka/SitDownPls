@@ -1,5 +1,65 @@
 @import '_variables.scss';
 
+@mixin hover {
+  @media (any-hover: hover) {
+    &:hover {
+      @content;
+    }
+  }
+}
+
+@mixin before_over_bg {
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    right: -10px;
+    bottom: -2px;
+    left: -10px;
+    @content;
+    opacity: 0;
+    transition: background-color .3s ease-in-out, opacity .3s ease-in-out;
+    z-index: -1;
+  }
+}
+
+@mixin focus_over_bg {
+
+  &:focus {
+    @content;
+
+    &::before {
+      opacity: 1;
+    }
+  }
+}
+
+@mixin hover_over_bg {
+  @include hover {
+    @content;
+
+    &::before {
+      background-color: transparent;
+    }
+  }
+}
+
+@mixin active_over_bg {
+  &:active {
+    @content;
+
+    &::before {
+      background-color: transparent;
+    }
+  }
+}
+
+
+
+
+
+
 @mixin clearListStryles {
   margin: 0;
   padding: 0;

@@ -45,11 +45,71 @@
     padding: 14px 0;
     background-color: transparent;
 
+
+
     &-link {
+      position: relative;
+      align-items: center;
+      outline: none;
+      color: var(--color_secondary);
+
+      @include before_over_bg {
+        background-color: var(--color_bone);
+      }
+
+      @include focus_over_bg {
+        color: var(--color_secondary);
+      }
+
+      @include hover_over_bg {
+        color: var(--color_secondary_light);
+      }
+
+      @include active_over_bg {
+        color: var(--color_secondary_shade);
+      }
+
+      // &::before {
+      //   content: "";
+      //   position: absolute;
+      //   top: -1px;
+      //   right: -10px;
+      //   bottom: -2px;
+      //   left: -10px;
+      //   background-color: var(--color_bone);
+      //   opacity: 0;
+      //   transition: background-color .3s ease-in-out, opacity .3s ease-in-out;
+      //   z-index: -1;
+      // }
+
+      // &:focus {
+      //   color: var(--color_secondary);
+
+      //   &::before {
+      //     opacity: 1;
+      //   }
+      // }
+
+      // @include hover {
+      //   color: var(--color_secondary_light);
+      //   &::before {
+      //     background-color: transparent;
+      //   }
+      // }
+
+      // &:active {
+      //   color: var(--color_secondary_shade);
+      //   &::before {
+      //     background-color: transparent;
+      //   }
+      // }
+    }
+
+    &-span {
       font-size: 14px;
       line-height: 100%;
       white-space: nowrap;
-      color: var(--color_secondary);
+      color: inherit;
     }
   }
 
@@ -57,7 +117,7 @@
     grid-area: submenu;
     // grid-column: 6 / span 7;
     justify-self: end;
-    padding: 18px 0;
+    padding: 16px 0;
     max-width: 710px;
     background-color: transparent;
 
@@ -74,19 +134,85 @@
     }
 
     &-link {
-      display: inherit;
+      position: relative;
+      display: inline-block;
       white-space: nowrap;
       font-size: 14px;
       line-height: 100%;
       color: var(--color_gray);
+      outline: none;
+      transition: color .3s ease-in-out;
+      // z-index: 2;
+
+      @include before_over_bg {
+        background-color: var(--color_pink_violet);
+      }
+
+      @include focus_over_bg {
+        color: var(--color_primary_shade);
+      }
+
+      @include hover_over_bg {
+        color: var(--color_primary);
+      }
+
+      @include active_over_bg {
+        color: var(--color_primary_shade);
+      }
+
+      // &::before {
+      //   content: "";
+      //   position: absolute;
+      //   top: -1px;
+      //   right: -10px;
+      //   bottom: -2px;
+      //   left: -10px;
+      //   background-color: var(--color_pink_violet);
+      //   opacity: 0;
+      //   transition: background-color .3s ease-in-out, opacity .3s ease-in-out;
+      //   z-index: -1;
+      // }
+
+      // &:focus {
+      //   color: var(--color_primary_shade);
+
+      //   &::before {
+      //     opacity: 1;
+      //   }
+      // }
+
+      // @include hover {
+      //   color: var(--color_primary);
+
+      //   &::before {
+      //     background-color: transparent;
+      //   }
+      // }
+
+      // &:active {
+      //   color: var(--color_primary_shade);
+
+      //   &::before {
+      //     background-color: transparent;
+      //   }
+      // }
+
+
+
     }
   }
+
+
 
   &__logo {
     grid-area: logo;
     // grid-column: span 2;
     padding: 32px 0;
     font-size: 0;
+
+    &:focus {
+      outline: none;
+    }
   }
 
   &__nav-majormenu {
