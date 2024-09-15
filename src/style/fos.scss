@@ -34,7 +34,7 @@
 
   &__descr {
     margin: 0;
-    margin-bottom: 16px;
+    margin-bottom: 15px;
     font-weight: 400;
     font-size: 14px;
     line-height: 132%;
@@ -58,12 +58,12 @@
 
   &__input {
     width: 100%;
-    border: 0;
+    border: 1px solid transparent;
     border-radius: 10px;
     background-color: var(--color_gray_light);
-    padding: 18px 0 17px 18px;
+    padding: 16.5px 0 16.5px 18px;
     outline: none;
-    transition: outline .3s ease-in-out, background-color .3s ease-in-out, border .3s ease-in-out;
+    transition: background-color .3s ease-in-out, border .3s ease-in-out;
 
     &::placeholder {
       font-weight: 400;
@@ -73,20 +73,19 @@
     }
 
     &:focus {
-      outline: 1px solid var(--color_primary);
+      border: 1px solid var(--color_primary);
       background-color: var(--color_light_violet);
     }
 
     @include hover {
-      outline: none;
+      border: 1px solid transparent;
       background-color: var(--color_md_gray);
     }
 
     &:active {
       color: var(--color_black);
-      outline: 1px solid var(--color_green_input);
+      border: 1px solid var(--color_green_input);
       background-color: var(--color_gray_light);
-
     }
   }
 
@@ -94,7 +93,6 @@
     padding: 19px 35px;
     margin-bottom: 12px;
     font-weight: 600;
-
   }
 
 
