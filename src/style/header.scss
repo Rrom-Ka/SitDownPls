@@ -52,6 +52,7 @@
       align-items: center;
       outline: none;
       color: var(--color_secondary);
+      transition: color .3s ease-in-out;
 
       @include before_over_bg {
         background-color: var(--color_bone);
@@ -68,41 +69,6 @@
       @include active_over_bg {
         color: var(--color_secondary_shade);
       }
-
-      // &::before {
-      //   content: "";
-      //   position: absolute;
-      //   top: -1px;
-      //   right: -10px;
-      //   bottom: -2px;
-      //   left: -10px;
-      //   background-color: var(--color_bone);
-      //   opacity: 0;
-      //   transition: background-color .3s ease-in-out, opacity .3s ease-in-out;
-      //   z-index: -1;
-      // }
-
-      // &:focus {
-      //   color: var(--color_secondary);
-
-      //   &::before {
-      //     opacity: 1;
-      //   }
-      // }
-
-      // @include hover {
-      //   color: var(--color_secondary_light);
-      //   &::before {
-      //     background-color: transparent;
-      //   }
-      // }
-
-      // &:active {
-      //   color: var(--color_secondary_shade);
-      //   &::before {
-      //     background-color: transparent;
-      //   }
-      // }
     }
 
     &-span {
@@ -159,46 +125,6 @@
       @include active_over_bg {
         color: var(--color_primary_shade);
       }
-
-      // &::before {
-      //   content: "";
-      //   position: absolute;
-      //   top: -1px;
-      //   right: -10px;
-      //   bottom: -2px;
-      //   left: -10px;
-      //   background-color: var(--color_pink_violet);
-      //   opacity: 0;
-      //   transition: background-color .3s ease-in-out, opacity .3s ease-in-out;
-      //   z-index: -1;
-      // }
-
-      // &:focus {
-      //   color: var(--color_primary_shade);
-
-      //   &::before {
-      //     opacity: 1;
-      //   }
-      // }
-
-      // @include hover {
-      //   color: var(--color_primary);
-
-      //   &::before {
-      //     background-color: transparent;
-      //   }
-      // }
-
-      // &:active {
-      //   color: var(--color_primary_shade);
-
-      //   &::before {
-      //     background-color: transparent;
-      //   }
-      // }
-
-
-
     }
   }
 
@@ -210,7 +136,7 @@
     padding: 32px 0;
     font-size: 0;
 
-    &:focus {
+    &-link {
       outline: none;
     }
   }
@@ -226,10 +152,29 @@
     }
 
     &-link {
+      position: relative;
       display: inline-block;
       vertical-align: text-bottom;
       font-size: 16px;
       color: var(--color_black);
+      outline: none;
+      transition: color .3s ease-in-out;
+
+      @include before_over_bg {
+        background-color: var(--color_pink_violet);
+      }
+
+      @include focus_over_bg {
+        color: var(--color_primary_shade);
+      }
+
+      @include hover_over_bg {
+        color: var(--color_primary);
+      }
+
+      @include active_over_bg {
+        color: var(--color_primary_shade);
+      }
     }
   }
 
@@ -238,7 +183,7 @@
     // grid-column: span 10;
 
     &-form {
-      position: relative;
+      // position: relative;
       width: 100%;
       font-size: 0;
     }
@@ -251,6 +196,7 @@
     }
 
     &-label {
+      position: relative;
       width: 100%;
     }
 
@@ -260,24 +206,95 @@
       padding-left: 59px;
       border: none;
       border-radius: 10px;
+      outline: none;
       background-color: var(--color_gray_light);
       font-size: 16px;
       line-height: 120%;
+      transition: color .3s ease-in-out;
+
+      & ~ .header__search-icon {
+        color: var(--color_gray);
+      }
+
+      &::placeholder {
+        font-size: 16px;
+        line-height: 120%;
+        vertical-align: sub;
+        color: var(--color_gray);
+      }
+
+      &:focus {
+        background-color: var(--color_pink_violet);
+        outline: 2px solid var(--color_primary);
+
+        ~ .header__search-icon {
+          color: var(--color_gray);
+        }
+      }
+
+      @include hover {
+        background-color: var(--color_md_gray);
+        outline:none
+        ~ .header__search-icon {
+          color: var(--color_gray);
+        }
+      }
+
+      &:active {
+        background-color: var(--color_gray_light);
+        & ~ .header__search-icon {
+          color: var(--color_primary);
+        }
+        &::placeholder {
+          color: var(--color_black);
+        }
+
+      }
+
+
     }
 
-    &::placeholder {
-      font-size: 16px;
-      line-height: 120%;
-      vertical-align: sub;
-      color: var(--color_gray);
-    }
 
     &-btn {
       position: absolute;
       top: 50%;
       transform: translateY(-50%);
       right: 32px;
+      outline: none;
+      // transition: all 3s;
+      &-use{
+        --circle-fill-color: transparent;
+        --circle-stroke-color: #A65CF0;
+        --path-stroke-color: #A65CF0;
+
+      }
+
+      &:focus &-use{
+        --circle-fill-color: #C998FB;
+        --path-stroke-color: #fff;
+      }
+
+      @media (any-hover: hover) {
+        &:hover &-use{
+          --circle-fill-color: #A65CF0;
+          --path-stroke-color: #fff;
+        }
+      }
+
+      &:active &-use{
+        --circle-fill-color: #7033AC;
+        --circle-stroke-color: #7033AC;
+        --path-stroke-color: #fff;
+      }
+
+      &:disabled &-use{
+        --circle-fill-color: transparent;
+        --circle-stroke-color: #999999;
+        --path-stroke-color: #999999;
+      }
     }
+
+
   }
 
   &__action {
@@ -287,11 +304,42 @@
     width: 99px;
     font-size: 0;
 
+    &-user {
+      position: relative;
+      outline: none;
+      transition: color .3s ease-in-out;
+      color: var(--color_primary);
+
+      @include before_over_bg {
+        top: 7px;
+        right: -4px;
+        bottom: 7px;
+        left: -4px;
+        background-color: var(--color_primary_light);
+      }
+
+      @include focus_over_bg {
+        color: var(--color_light);
+      }
+
+      @include hover_over_bg {
+        color: var(--color_primary_light);
+      }
+
+      @include active_over_bg {
+        color: var(--color_primary_shade);
+      }
+
+    }
+
     &-basket {
       position: relative;
       display: inline-block;
+      outline: none;
+      transition: color .3s ease-in-out;
+      color: var(--color_primary);
 
-      &::before {
+      &::after {
         content: "0";
         position: absolute;
         top: 50%;
@@ -305,6 +353,26 @@
         border-radius: 100%;
         background-color: var(--color_secondary);
         color: var(--color_light);
+      }
+
+      @include before_over_bg {
+        top: 7px;
+        right: -4px;
+        bottom: 7px;
+        left: -15px;
+        background-color: var(--color_primary_light);
+      }
+
+      @include focus_over_bg {
+        color: var(--color_light);
+      }
+
+      @include hover_over_bg {
+        color: var(--color_primary_light);
+      }
+
+      @include active_over_bg {
+        color: var(--color_primary_shade);
       }
     }
   }

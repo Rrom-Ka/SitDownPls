@@ -1,4 +1,5 @@
 @import '_variables.scss';
+@import '_mixins.scss';
 
 html {
   box-sizing: border-box;
@@ -156,7 +157,30 @@ body {
   color: var(--color_light);
   border: none;
   border-radius: 10px;
+  outline: none;
   background-color: var(--color_primary);
+  transition: outline .3s ease-in-out, background-color .3s ease-in-out;
+
+  &:focus {
+    outline: 2px solid var(--color_primary_shade);
+    background-color: var(--color_primary_light);
+  }
+
+  @include hover {
+    outline: none;
+    background-color: var(--color_primary_light);
+  }
+
+  &:active {
+    outline: none;
+    background-color: var(--color_primary_shade);
+  }
+
+  &:disabled {
+    color: var(--color_gray);
+    outline: none;
+    background-color: var(--color_md_gray);
+  }
 }
 
 .btn-hole {
@@ -167,6 +191,27 @@ body {
   outline: 2px solid var(--color_primary);
   border-radius: 10px;
   padding: 17px 35px;
+  background-color: transparent;
+  transition: outline .3s ease-in-out, background-color .3s ease-in-out;
+
+  &:focus {
+    color: var(--color_light);
+    outline: 2px solid var(--color_primary);
+    background-color: var(--color_primary_light);
+  }
+
+  @include hover {
+    color: var(--color_light);
+
+    outline: none;
+    background-color: var(--color_primary);
+  }
+
+  &:active {
+    color: var(--color_light);
+    outline: none;
+    background-color: var(--color_primary_shade);
+  }
 }
 
 @media (max-width: 1200px) {
