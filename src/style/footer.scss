@@ -1,3 +1,5 @@
+@import '_mixins.scss';
+
 .footer {
   &__top {
     padding-top: 24px;
@@ -9,6 +11,10 @@
     grid-column: span 2;
     flex-direction: column;
     justify-content: space-between;
+  }
+
+  &__logo-link {
+    outline: none;
   }
 
   &__nav {
@@ -56,19 +62,73 @@
       }
 
       &-link {
+        position: relative;
         font-weight: 400;
         font-size: 14px;
         line-height: 100%;
         color: var(--color_gray);
+        outline: none;
+        transition: color .3s ease-in-out;
+        z-index: 2;
+
+        @include before_over_bg {
+          background-color: var(--color_pink_violet);
+          z-index: 1;
+        }
+
+        @include focus_over_bg {
+          color: var(--color_primary_shade);
+        }
+
+        @include hover_over_bg {
+          color: var(--color_primary);
+        }
+
+        @include active_over_bg {
+          color: var(--color_primary_shade);
+        }
       }
     }
   }
 
   &__social {
+    margin-left: -3px;
     font-size: 0;
-    &-link-ok {
-      margin-right: 20px;
+
+    &-link {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 36px;
+      height: 36px;
+      color: var(--color_gray);
+      outline: none;
+      transition: color .3s ease-in-out, background-color .3s ease-in-out;
+
+      &:focus {
+        background-color: var(--color_primary_light);
+        color: var(--color_light);
+      }
+
+      @include hover {
+        color: var(--color_primary);
+        background-color: transparent;
+
+      }
+
+      &:active {
+        color: var(--color_primary_shade);
+        background-color: transparent;
+
+      }
+
+      &-ok {
+        margin-right: 14px;
+      }
     }
+
+
   }
 
 

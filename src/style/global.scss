@@ -188,11 +188,12 @@ body {
   font-size: 16px;
   line-height: 100%;
   color: var(--color_primary);
+  outline-offset: -1px;
   outline: 2px solid var(--color_primary);
   border-radius: 10px;
   padding: 17px 35px;
   background-color: transparent;
-  transition: outline .3s ease-in-out, background-color .3s ease-in-out;
+  transition: outline .3s ease-in-out, background-color .3s ease-in-out, color .3s ease-in-out;
 
   &:focus {
     color: var(--color_light);
