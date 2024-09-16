@@ -5,13 +5,8 @@
   &__container {
     padding-bottom: 70px;
     background-repeat: no-repeat;
-
-    // background-position-x: 671px;
-    // background-position-y: 60px;
-
     background-position-x: 98%;
     background-position-y: 38%;
-
     background-size: 47.6%;
     background-image: url("./img/fos/fos.png");
 
@@ -19,8 +14,6 @@
       background-image: url("./img/fos/fos_2x.png");
     }
   }
-
-
 
   &__wrap {
     grid-column: span 6;
@@ -95,11 +88,8 @@
     font-weight: 600;
   }
 
-
   //check
   &__checkbox {
-
-
 
     &-label {
       position: relative;
@@ -119,11 +109,8 @@
       margin-bottom: 20px;
     }
 
-    &-input {
-      display: none;
-    }
-
     &-link {
+      position: relative;
       font-family: "Open Sans", sans-serif;
       font-weight: 400;
       font-size: 14px;
@@ -131,9 +118,27 @@
       text-decoration: underline;
       text-decoration-skip-ink: none;
       color: #a65cf0;
+      outline: none;
+      transition: color .3s ease-in-out;
+      z-index: 2;
+
+      @include before_over_bg {
+        background-color: var(--color_pink_violet);
+        z-index: 1;
+      }
+
+      @include focus_over_bg {
+        color: var(--color_primary_shade);
+      }
+
+      @include hover_over_bg {
+        color: var(--color_primary);
+      }
+
+      @include active_over_bg {
+        color: var(--color_primary_shade);
+      }
     }
-
-
 
     &-span {
       position: absolute;
@@ -147,6 +152,7 @@
       -webkit-transition: border .3s ease;
       -o-transition: border .3s ease;
       transition: border .3s ease;
+
     }
 
     &-input~&-span::before {
@@ -158,7 +164,7 @@
       content: '';
       text-align: center;
       background-color: var(--color_primary);
-      background-image: url(./img/sprite.svg#checkbox);
+      background-image: url('./img/sprite.svg#checkbox');
       background-repeat: no-repeat;
       background-size: 300%;
       background-position: center;
@@ -182,14 +188,8 @@
   .fos {
 
     &__container {
-      // padding-bottom: 70px;
-      // background-repeat: no-repeat;
-      // background-position-x: 474px;
-      // background-position-y: 113px;
-
       background-position-x: 92.5%;
-    background-position-y: 43%;
-
+      background-position-y: 43%;
       background-size: 50%;
       background-image: url("./img/fos/fos-1024.png");
 
@@ -212,11 +212,8 @@
   .fos {
 
     &__container {
-
       background-position-x: 87.7%;
-    background-position-y: 37%;
-      // background-position-x: 509px;
-      // background-position-y: 47px;
+      background-position-y: 37%;
       background-size: 24.4%;
       background-image: url("./img/fos/fos-768.png");
 
@@ -231,22 +228,19 @@
 
     &__label-email {
       margin-bottom: 29px;
-  }
+    }
   }
 }
 
 @media (max-width: 576px) {
-
   .fos {
-
     &__container {
       background-image: none;
     }
+
     &__wrap {
       grid-column: span 6;
     }
-
-
 
     &__btn {
       margin-bottom: 10px;
