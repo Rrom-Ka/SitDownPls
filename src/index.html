@@ -16,7 +16,11 @@
 </head>
 
 <body>
-  @include('partials/header.html')
+  <header class="header">
+    <div class="container grid header__container">
+      @include('partials/headerTop.html')
+    </div>
+  </header>
   <main class="main">
     @include('partials/hero.html')
     @include('partials/offers.html')

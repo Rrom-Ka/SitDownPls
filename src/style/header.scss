@@ -9,7 +9,8 @@
     grid-template-areas:
       "phone phone . . . submenu submenu submenu submenu submenu submenu submenu"
       "logo logo logo majormenu majormenu majormenu majormenu majormenu majormenu majormenu majormenu majormenu"
-      "serch serch serch serch serch serch serch serch serch serch action action";
+      "serch serch serch serch serch serch serch serch serch serch action action"
+      "bread bread bread bread bread bread bread bread bread bread bread bread";
   }
 
   &::before {
@@ -274,8 +275,8 @@
         --path-stroke-color: #fff;
       }
 
-      @media (any-hover: hover) {
-        &:hover &-use{
+      @include hover {
+        & .header__search-btn-use {
           --circle-fill-color: #A65CF0;
           --path-stroke-color: #fff;
         }
@@ -376,6 +377,63 @@
       }
     }
   }
+
+  &__breadcrumbs {
+    grid-area: bread;
+    padding-top: 20px;
+
+    &-list {
+      color: var(--color_gray);
+      list-style-type: '/';
+    }
+
+    &-item {
+      padding-right: 11px;
+    padding-left: 3px;
+
+      &:first-child {
+        list-style-type: none;
+        padding-left: 0;
+      }
+
+      &:last-child {
+        padding-right: 0;
+       & .header__breadcrumbs-link {
+        color: var(--color_primary_shade);
+      }
+    }
+    }
+
+    &-link {
+      position: relative;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 100%;
+      color: var(--color_gray);
+      outline: none;
+      transition: color .3s ease-in-out;
+
+      @include before_over_bg {
+        background-color: var(--color_pink_violet);
+      }
+
+      @include focus_over_bg {
+        color: var(--color_primary_shade);
+      }
+
+      @include hover_over_bg {
+        color: var(--color_primary);
+      }
+
+      @include active_over_bg {
+        color: var(--color_primary_shade);
+      }
+    }
+
+
+  }
+
+
 }
 
 @media (max-width: 1200px) {
@@ -385,7 +443,8 @@
         "phone phone phone phone phone phone phone phone phone"
         "submenu submenu submenu submenu submenu submenu submenu action action"
         "logo logo majormenu majormenu majormenu majormenu majormenu majormenu majormenu"
-        "serch serch serch serch serch serch serch . .";
+        "serch serch serch serch serch serch serch . ."
+        "bread bread bread bread bread bread bread bread bread";
     }
 
     &__nav-submenu {
@@ -428,7 +487,9 @@
         "submenu submenu submenu submenu submenu submenu"
         "logo logo logo  action action action"
         "majormenu majormenu majormenu majormenu majormenu majormenu"
-        "serch serch serch serch serch serch";
+        "serch serch serch serch serch serch"
+        "bread bread bread bread bread bread";
+
       padding: 0 67px 0 68px;
     }
 
@@ -543,6 +604,10 @@
       &-link {
         white-space: nowrap;
       }
+    }
+
+    &__breadcrumbs {
+      display: none;
     }
   }
 }
