@@ -302,3 +302,11 @@
     }
   }
 }
+
+@media (max-width:992px) {
+  .sidebar {
+    grid-column: span 6;
+  }
+
+
+}
