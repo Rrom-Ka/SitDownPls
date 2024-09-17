@@ -33,6 +33,15 @@
       //   margin-right: 0;
       // }
 
+      &-active {
+        background-color: var(--color_primary);
+
+        & .rightCatalog__pagination-span {
+
+          color: var(--color_light);
+        }
+      }
+
       &-3 {
         display: none;
       }
@@ -49,6 +58,24 @@
       color: var(--color_primary);
     }
   }
+}
 
+@media (max-width:1200px) {
+
+  .rightCatalog {
+
+    &__title {
+      display: inherit;
+      order: -1;
+    }
+
+    &__item:nth-child(3n) {
+      grid-column: span 3;
+    }
+
+    &__pagination {
+      grid-column: span 9;
+    }
+  }
 
 }
