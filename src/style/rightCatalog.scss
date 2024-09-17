@@ -118,7 +118,20 @@
         display: block;
       }
     }
-
+  }
 }
 
+@media (max-width:576px) {
+
+  .rightCatalog {
+
+    &__pagination {
+      padding-top: 16px;
+      gap: 14px;
+    }
+
+    &__item {
+      order: 0;
+    }
+  }
 }

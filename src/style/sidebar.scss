@@ -35,8 +35,11 @@
   }
 
   &__checkbox {
-    display: flex;
     flex-direction: column;
+
+    &-wrap {
+      flex-direction: column;
+    }
 
     &-color {
       flex-direction: column;
@@ -290,6 +293,11 @@
       flex-direction: row;
       padding-top: 1px;
 
+      &-wrap {
+        flex-direction: row;
+        margin-right: 84px;
+      }
+
       &-color {
         margin-bottom: 0;
         margin-right: 47px;
@@ -297,7 +305,6 @@
 
       &-categories {
         margin-bottom: 0;
-        margin-right: 84px;
       }
     }
   }
@@ -306,6 +313,30 @@
 @media (max-width:992px) {
   .sidebar {
     grid-column: span 6;
+  }
+}
+
+
+@media (max-width:568px) {
+
+  .catalog__container {
+    margin-top: -8px;
+    grid-template-rows: 39px 236px 278px 278px 278px;
+    grid-row-gap: 16px;
+    // padding-bottom: 70px;
+  }
+
+  .filter__checkbox {
+    flex-direction: column;
+
+    &-wrap {
+      margin-right: 0;
+      margin-bottom: 17px;
+    }
+
+    &-color {
+      margin-right: 31px;
+    }
   }
 
 
