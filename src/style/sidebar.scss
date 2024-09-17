@@ -133,6 +133,7 @@
       &-1 {
         margin-right: 5px;
       }
+
     }
 
     &-input {
@@ -140,12 +141,30 @@
       width: 100%;
       border: 1px solid var(--color_gray);
       border-radius: 2px;
+      outline: none;
+      transition: border .3s ease-in-out, background-color .3S ease-in-out;
 
       &::placeholder {
         font-weight: 400;
         font-size: 16px;
         line-height: 130%;
         color: var(--color_md_shade);
+      }
+
+      &:focus {
+        background-color: var(--color_pink_violet);
+        border: 1px solid var(--color_primary);
+      }
+
+      @include hover {
+        border: 1px solid var(--color_primary);
+        background-color: transparent;
+      }
+
+      &:active {
+        border: 1px solid var(--color_primary_shade);
+        background-color: transparent;
+
       }
     }
   }
@@ -210,7 +229,7 @@
         content: "";
         left: 0;
         bottom: -3px;
-        width: 100%;
+        width: 76%;
         height: 2px;
         background-color: var(--color_primary);
         opacity: 0;
@@ -218,7 +237,9 @@
 
       }
 
-      &~.bilbord__catalog-svg {
+      & .bilbord__catalog-svg {
+        display: inline-block;
+        vertical-align: bottom;
         --circle-fill-color: transparent;
         --circle-stroke-color: #A65CF0;
         --path-stroke-color: #A65CF0;
@@ -227,7 +248,7 @@
       &:focus::after {
         opacity: 1;
 
-        &~.bilbord__catalog-svg {
+        & .bilbord__catalog-svg {
           --circle-fill-color: #C998FB;
           --path-stroke-color: #fff;
         }
@@ -238,7 +259,7 @@
           opacity: 1;
         }
 
-        &~.bilbord__catalog-svg {
+        & .bilbord__catalog-svg {
           --circle-fill-color: #A65CF0;
           --path-stroke-color: #fff;
         }
@@ -252,7 +273,7 @@
           opacity: 1;
         }
 
-        &~.bilbord__catalog-svg {
+        & .bilbord__catalog-svg {
           --circle-fill-color: #7033AC;
           --circle-stroke-color: #7033AC;
           --path-stroke-color: #fff;

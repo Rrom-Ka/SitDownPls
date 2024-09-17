@@ -118,7 +118,7 @@
           content: "";
           left: 0;
           bottom: -3px;
-          width: 100%;
+          width: 76%;
           height: 2px;
           background-color: var(--color_primary);
           opacity: 0;
@@ -126,7 +126,9 @@
 
         }
 
-        &~.block__catalog-svg {
+        & .block__catalog-svg {
+          display: inline-block;
+          vertical-align: bottom;
           --circle-fill-color: transparent;
           --circle-stroke-color: #A65CF0;
           --path-stroke-color: #A65CF0;
@@ -135,7 +137,7 @@
         &:focus::after {
           opacity: 1;
 
-          &~.block__catalog-svg {
+          & .block__catalog-svg {
             --circle-fill-color: #C998FB;
             --path-stroke-color: #fff;
           }
@@ -146,7 +148,7 @@
             opacity: 1;
           }
 
-          &~.block__catalog-svg {
+          & .block__catalog-svg {
             --circle-fill-color: #A65CF0;
             --path-stroke-color: #fff;
           }
@@ -160,7 +162,7 @@
             opacity: 1;
           }
 
-          &~.block__catalog-svg {
+          & .block__catalog-svg {
             --circle-fill-color: #7033AC;
             --circle-stroke-color: #7033AC;
             --path-stroke-color: #fff;

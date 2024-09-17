@@ -476,6 +476,7 @@
 
 @media (max-width: 992px) {
   .header {
+    padding-bottom: 31px;
 
     &::before {
       top: 59px;
@@ -503,7 +504,7 @@
 
     &__nav-submenu {
       justify-self: auto;
-      padding: 19px 7px 18px 4px;
+      padding: 17px 7px 16px 4px;
 
       &-item:not(:last-child) {
         margin-right: 0;
@@ -552,6 +553,7 @@
 
 @media (max-width: 767px) {
   .header {
+    padding-bottom: 32px;
 
     &::before {
       top: 0;
