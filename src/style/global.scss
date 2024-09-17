@@ -264,3 +264,97 @@ body {
 
 
 }
+
+
+ .article {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: baseline;
+  padding: 15px;
+  padding-bottom: 30px;
+  // padding-top: 72px;
+  height: 100%;
+  background-color: var(--color_gray_light);
+  border-radius: 10px;
+
+  &__mark {
+    position: absolute;
+    left: 52px;
+    top: 31px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    // padding: 11px 0 10px 20px;
+    // width: 92px;
+    // height: 34px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    color: var(--color_secondary);
+    z-index: 1;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: -22px;
+      width: 16px;
+      height: 15px;
+      background-image: url("./img/sprite.svg#goldStar");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position-x: center;
+      background-position-y: center;
+      z-index: -1;
+    }
+
+  }
+
+  &__cartton {
+    align-self: center;
+    margin-bottom: 12px;
+  }
+
+  &__title,
+  &__title-number {
+    margin: 0;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    color: var(--color_black);
+  }
+
+  &__title-number {
+    margin-bottom: 23px;
+  }
+
+  &__wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: baseline;
+    width: 100%;
+    padding-left: 15px;
+  }
+
+
+
+  &__price-old {
+    margin: 0;
+    margin-bottom: 26px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    // text-decoration: line-through;
+    color: var(--color_gray);
+  }
+
+
+
+  &__btn {
+    margin-bottom: 2px;
+  }
+
+}

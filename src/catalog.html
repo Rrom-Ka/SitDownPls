@@ -18,11 +18,18 @@
     <div class="container grid header__container">
     @include('partials/headerTop.html')
     @include('partials/breadcrumbs.html')
-    </div>
-  </header>
-  <main>
+  </div>
+</header>
+<main>
+  <div class="catalog__container container grid">
+
+    @include('partials/sidebar.html')
+    @include('partials/rightCatalog.html')
+  </div>
+
 
   </main>
+
   @include('partials/footer.html')
 </body>
 </html>

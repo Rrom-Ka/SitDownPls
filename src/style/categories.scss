@@ -23,7 +23,7 @@
     grid-column: span 4;
   }
 
-  & .article {
+  & .block {
     padding: 30px 0 32px 0;
     height: 100%;
     border-radius: 10px;
@@ -33,6 +33,7 @@
       flex-direction: column;
       align-items: baseline;
       justify-content: space-between;
+      padding: 0;
       height: 100%;
     }
 
@@ -121,11 +122,11 @@
           height: 2px;
           background-color: var(--color_primary);
           opacity: 0;
-          transition: opacity .3s ease-in-out, color .3s ease-in-out, background-color .3s ease-in-out ;
+          transition: opacity .3s ease-in-out, color .3s ease-in-out, background-color .3s ease-in-out;
 
         }
 
-        &~.article__catalog-svg {
+        &~.block__catalog-svg {
           --circle-fill-color: transparent;
           --circle-stroke-color: #A65CF0;
           --path-stroke-color: #A65CF0;
@@ -134,7 +135,7 @@
         &:focus::after {
           opacity: 1;
 
-          &~.article__catalog-svg {
+          &~.block__catalog-svg {
             --circle-fill-color: #C998FB;
             --path-stroke-color: #fff;
           }
@@ -145,7 +146,7 @@
             opacity: 1;
           }
 
-          &~.article__catalog-svg {
+          &~.block__catalog-svg {
             --circle-fill-color: #A65CF0;
             --path-stroke-color: #fff;
           }
@@ -159,7 +160,7 @@
             opacity: 1;
           }
 
-          &~.article__catalog-svg {
+          &~.block__catalog-svg {
             --circle-fill-color: #7033AC;
             --circle-stroke-color: #7033AC;
             --path-stroke-color: #fff;
@@ -178,7 +179,7 @@
     }
   }
 
-  & .article-5 .article__item:not(:last-child) {
+  & .block-5 .block__item:not(:last-child) {
     margin-right: 43px;
   }
 }
@@ -203,15 +204,15 @@
       order: 3;
     }
 
-    & .article {
+    & .block {
       padding-bottom: 31px;
     }
 
-    & .article__list {
+    & .block__list {
       margin-bottom: 8px;
     }
 
-    & .article-1 .article__list {
+    & .block-1 .block__list {
       margin-bottom: 14px;
     }
   }
@@ -252,19 +253,20 @@
       }
     }
 
-    & .article__inner {
+    & .block__inner {
       margin-bottom: 15px;
+      align-items: end;
     }
 
-    & .article-1 .article__list {
+    & .block-1 .block__list {
       margin-bottom: 14px;
     }
 
-    & .article-1 .article__item:not(:last-child) {
+    & .block-1 .block__item:not(:last-child) {
       margin-right: 21px;
     }
 
-    & .article {
+    & .block {
 
       &-2,
       &-3,
@@ -272,31 +274,32 @@
       &-5 {
         padding-top: 16px;
 
-        & .article__list {
+        & .block__list {
           flex-direction: column;
           align-items: baseline;
           margin-bottom: 6px;
           padding-left: 16px;
         }
 
-        & .article__item:not(:last-child) {
+        & .block__item:not(:last-child) {
           line-height: 50%;
         }
 
-        & .article__title {
+        & .block__title {
           padding-left: 16px;
+          max-width: 90px;
           font-size: 16px;
           line-height: 107%;
         }
 
-        & .article__link {
+        & .block__link {
           font-size: 10px;
         }
 
       }
     }
 
-    & .article {
+    & .block {
       padding-bottom: 12px;
 
       &__item:not(:last-child) {
@@ -305,6 +308,33 @@
 
       &__title {
         margin-bottom: 0;
+
+        &-svg {
+          display: inline-block;
+          margin-left: 7px;
+          --circle-fill-color: transparent;
+          --circle-stroke-color: #A65CF0;
+          --path-stroke-color: #A65CF0;
+
+          &:focus {
+
+
+              --circle-fill-color: #C998FB;
+              --path-stroke-color: #fff;
+          }
+
+          @include hover {
+              --circle-fill-color: #A65CF0;
+              --path-stroke-color: #fff;
+            }
+
+          &:active {
+
+              --circle-fill-color: #7033AC;
+              --circle-stroke-color: #7033AC;
+              --path-stroke-color: #fff;
+          }
+        }
       }
 
       &__cartoon {
@@ -318,7 +348,7 @@
       }
     }
 
-    & .article-5 .article__item:not(:last-child) {
+    & .block-5 .block__item:not(:last-child) {
       margin-right: 0;
     }
   }

@@ -15,7 +15,7 @@
     }
   }
 
-  & .article {
+  & .bricket {
     position: relative;
     display: flex;
     padding: 30px;
@@ -117,7 +117,7 @@
       }
     }
 
-    & .article {
+    & .bricket {
       &::before {
         // content: "";
         // position: absolute;
@@ -150,11 +150,11 @@
 
 
 
-    .article__wrap {
+    .bricket__wrap {
       height: 192px;
     }
 
-    & .article__descr {
+    & .bricket__descr {
       font-size: 16px;
     }
   }
