@@ -1,0 +1,21 @@
+.marketplace {
+  padding-top: 41px;
+  padding-bottom: 69px;
+
+  &__title {
+    margin: 0;
+    margin-bottom: 24px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    color: var(--color_black);
+  }
+
+  &__container {
+    grid-template-rows: 420px;
+  }
+
+  &__item {
+    grid-column: span 3;
+  }
+}

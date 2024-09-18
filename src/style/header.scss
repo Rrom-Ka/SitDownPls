@@ -1,4 +1,4 @@
-@import '_variables.scss';
+// @import '_variables.scss';
 @import '_mixins.scss';
 
 .header {
@@ -184,7 +184,7 @@
     // grid-column: span 10;
 
     &-form {
-      // position: relative;
+      position: relative;
       width: 100%;
       font-size: 0;
     }
@@ -228,15 +228,15 @@
         background-color: var(--color_pink_violet);
         outline: 2px solid var(--color_primary);
 
-        ~ .header__search-icon {
+        & ~ .header__search-icon {
           color: var(--color_gray);
         }
       }
 
       @include hover {
         background-color: var(--color_md_gray);
-        outline:none
-        ~ .header__search-icon {
+        outline:none;
+        & ~ .header__search-icon {
           color: var(--color_gray);
         }
       }
