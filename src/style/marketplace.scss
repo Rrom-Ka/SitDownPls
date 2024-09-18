@@ -19,3 +19,21 @@
     grid-column: span 3;
   }
 }
+
+
+@media(max-width: 1200px) {
+  .marketplace__item-7 {
+    display: none;
+  }
+}
+
+@media(max-width: 992px) {
+  .marketplace {
+    padding-top: 0;
+
+    &__item-12 {
+      display: none;
+    }
+  }
+
+}
