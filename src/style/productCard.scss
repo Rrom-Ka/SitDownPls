@@ -5,7 +5,7 @@
   grid-template-rows: 327px 375px;
   grid-row-gap: 32px;
 
-  &__container {
+  &-container {
     padding-top: 12px;
     padding-bottom: 41px;
   }
@@ -84,7 +84,7 @@
         line-height: 130%;
         color: var(--color_primary);
         outline: none;
-        // transition: color .3s ease-in-out;
+        transition: color .3s ease-in-out;
 
         &::after {
           position: absolute;
@@ -105,7 +105,9 @@
         }
 
         @include hover {
+          color: var(--color_primary_light);
           &::after {
+            background-color: var(--color_primary_light);
             opacity: 1;
           }
         }
@@ -215,7 +217,7 @@
   .specification {
     grid-template-rows: 296px 375px;
 
-    &__container {
+    &-container {
       padding-top: 3px;
       padding-bottom: 28px;
     }
@@ -263,7 +265,7 @@
   .specification {
     grid-template-rows: 298px 297px 326px 377px;
 
-    &__container {
+    &-container {
       padding-top: 0;
       // padding-bottom: 28px;
     }
@@ -310,7 +312,7 @@
   .specification {
     grid-template-rows: 104px 227px 405px 646px;
 
-    &__container {
+    &-container {
       margin-top: -8px;
       // padding-top: 0;
       // padding-bottom: 28px;

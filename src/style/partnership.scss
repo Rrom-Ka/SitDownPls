@@ -1,0 +1,115 @@
+.parthnership-section-title {
+  margin: 0;
+  margin-bottom: 12px;
+  font-weight: 400;
+  font-size: 24px;
+  color: var(--color_black);
+}
+
+.partner {
+  &__title {
+    margin: 0;
+    margin-bottom: 32px;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 100%;
+    color: var(--color_black);
+  }
+}
+
+.contractor {
+  &__descr {
+    grid-column: span 8;
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 180%;
+    color: var(--color_md_shade);
+  }
+
+}
+
+.giving {
+  &__list {
+    grid-column: 1/span 6;
+    margin-bottom: 12px;
+    padding-left: 37px;
+    background-repeat: no-repeat;
+    background-size: 25%;
+    background-position-x: -66px;
+    background-position-y: top;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+    &-1 {
+      background-image: url(./img/sprite.svg#network);
+    }
+
+    &-2 {
+      background-image: url(./img/sprite.svg#briefcase);
+    }
+
+    &-3 {
+      background-image: url(./img/sprite.svg#request);
+    }
+  }
+
+  &__descr {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--color_md_shade);
+}
+}
+
+.edge {
+
+  &__list {
+    grid-column: span 8;
+  }
+
+  &__subtitle {
+    margin: 0;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--color_secondary);
+  }
+
+  &__descr {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 180%;
+    color: var(--color_md_shade);
+  }
+}
+
+.guarantees  {
+
+  &__item {
+    grid-column: span 8;
+  }
+
+  &__descr {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 180%;
+    color: var(--color_md_shade);
+  }
+
+  &__notice {
+    grid-column: 1/span 6;
+
+    &-descr {
+      margin: 0;
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 150%;
+      color: var(--color_black);
+    }
+  }
+}
