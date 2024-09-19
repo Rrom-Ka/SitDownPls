@@ -1,3 +1,6 @@
+@import '_mixins.scss';
+
+
 .specification {
   grid-template-rows: 327px 375px;
   grid-row-gap: 32px;
@@ -74,10 +77,48 @@
       }
 
       &-mini {
+        position: relative;
+        // display: inline-block;
         font-weight: 400;
         font-size: 16px;
         line-height: 130%;
         color: var(--color_primary);
+        outline: none;
+        // transition: color .3s ease-in-out;
+
+        &::after {
+          position: absolute;
+          content: "";
+          left: 12%;
+          right: 12%;
+          bottom: -3px;
+          width: 76%;
+          height: 2px;
+          background-color: var(--color_primary);
+          opacity: 0;
+          transition: opacity .3s ease-in-out, color .3s ease-in-out, background-color .3s ease-in-out;
+
+        }
+
+        &:focus::after {
+          opacity: 1;
+        }
+
+        @include hover {
+          &::after {
+            opacity: 1;
+          }
+        }
+
+        &:active {
+          color: var(--color_primary_shade);
+
+          &::after {
+            background-color: var(--color_primary_shade);
+            opacity: 1;
+          }
+        }
+
       }
     }
   }
