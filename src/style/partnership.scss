@@ -172,3 +172,113 @@
     }
   }
 }
+
+@media (max-width: 992px) {
+  .partner {
+    margin-top: 0;
+  }
+
+  .contractor__descr {
+    grid-column: span 6;
+  }
+
+  .edge__list {
+    grid-column: span 6;
+  }
+
+  .guarantees {
+    padding-bottom: 71px;
+  }
+
+  .guarantees__item {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 576px) {
+
+  .parthnership-section-title {
+    margin-bottom: 12px;
+    font-size: 16px;
+
+  }
+
+  .partner__title {
+    font-size: 24px;
+  }
+
+  .contractor {
+    padding-bottom: 33px;
+
+    &__descr {
+      font-size: 14px;
+    }
+  }
+
+  .giving {
+
+    &__title {
+      margin-bottom: 13px;
+    }
+
+    &__descr {
+      font-size: 14px;
+    }
+
+    &__list {
+      background-size: 48%;
+      background-position-x: -58px;
+    }
+  }
+
+  .edge {
+
+    &__title {
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    &__descr {
+      font-size: 14px;
+      line-height: 179%;
+    }
+
+    &__subtitle {
+      margin-bottom: 14px;
+    }
+
+    &__list:not(:last-child) {
+      margin-bottom: 13px;
+    }
+  }
+
+  .guarantees {
+    padding-bottom: 70px;
+
+    &__descr {
+      font-size: 14px;
+      line-height: 179%;
+    }
+
+    &__list {
+      padding-bottom: 12px;
+    }
+
+    &__item {
+      padding-bottom: 19px;
+    }
+
+    &__notice {
+      --gap-garnt: 16px;
+
+      &-descr {
+        font-size: 16px;
+        padding-top: 0;
+        padding-bottom: 0;
+      }
+    }
+  }
+
+
+
+}
