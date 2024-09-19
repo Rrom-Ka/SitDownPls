@@ -267,12 +267,37 @@
 
 @media(max-width: 576px) {
   .specification {
-    grid-template-rows: 298px 297px 326px 377px;
+    grid-template-rows: 104px 227px 405px 646px;
 
     &__container {
       margin-top: -8px;
       // padding-top: 0;
       // padding-bottom: 28px;
+    }
+
+    &__interaction {
+      &-title {
+        margin-bottom: 7px;
+        font-size: 16px;
+      }
+
+      &-descr {
+        margin-bottom: 16px;
+        max-width: 245px;
+      }
+
+      &-price {
+        margin-bottom: 16px;
+        font-size: 24px;
+      }
+
+      &-btn-wrap {
+        width: 100%;
+      }
+
+      &-btn-pay {
+        padding: 20px 35px 18px 36px;
+      }
     }
 
     // &__cartoon {
@@ -284,21 +309,47 @@
     //   grid-column: span 6;
     // }
 
-    // &__scheme {
-    //   grid-column: span 5;
-    // }
+    &__scheme {
+      grid-column: span 6;
+
+      &-wrap {
+        gap: 16px;
+      }
+    }
 
     &__parameters {
-      --k: 6;
-      --m: 5;
-      --Kl: 4;
-      --Kr: 2;
-      --Ml: 3;
-      --Mr: 2;
-      --gap: 16px;
-      --thin: 2px;
-      grid-column: span 6;
-      margin-top: -2px;
+      // --k: 6;
+      // --m: 5;
+      // --Kl: 4;
+      // --Kr: 2;
+      // --Ml: 3;
+      // --Mr: 2;
+      // --gap: 16px;
+      // --thin: 2px;
+      // grid-column: span 6;
+      margin-top: -1px;
+
+      &-item {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 6px;
+      }
+
+      &-span {
+        margin-right: 0;
+        margin-left: 0;
+        width: auto;
+
+        &-parametr {
+          font-size: 10px;
+          line-height: 100%;
+
+          &::after {
+            display: none;
+          }
+        }
+
+      }
 
     }
   }

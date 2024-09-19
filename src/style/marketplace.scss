@@ -37,3 +37,19 @@
   }
 
 }
+
+@media(max-width: 576px) {
+  .marketplace {
+    padding-top: 0;
+
+    &__container {
+      grid-template-rows: 278px;
+  }
+
+  & .article__cartton-11 {
+    margin-bottom: 5px;
+  }
+
+  }
+
+}
