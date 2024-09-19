@@ -1,15 +1,18 @@
 .parthnership-section-title {
   margin: 0;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
   font-weight: 400;
   font-size: 24px;
   color: var(--color_black);
 }
 
 .partner {
+  margin-top: -2px;
+  padding-bottom: 35px;
+
   &__title {
     margin: 0;
-    margin-bottom: 32px;
+    // margin-bottom: 32px;
     font-weight: 400;
     font-size: 32px;
     line-height: 100%;
@@ -18,6 +21,8 @@
 }
 
 .contractor {
+  padding-bottom: 34px;
+
   &__descr {
     grid-column: span 8;
     margin: 0;
@@ -30,18 +35,21 @@
 }
 
 .giving {
+  padding-bottom: 34px;
+
   &__list {
     grid-column: 1/span 6;
     margin-bottom: 12px;
     padding-left: 37px;
     background-repeat: no-repeat;
-    background-size: 25%;
-    background-position-x: -66px;
+    background-size: 21%;
+    background-position-x: -53px;
     background-position-y: top;
 
     &:last-child {
       margin-bottom: 0;
     }
+
     &-1 {
       background-image: url(./img/sprite.svg#network);
     }
@@ -61,18 +69,24 @@
     font-size: 16px;
     line-height: 150%;
     color: var(--color_md_shade);
-}
+  }
 }
 
 .edge {
 
+  padding-bottom: 34px;
+
   &__list {
     grid-column: span 8;
+
+    &:not(:last-child) {
+      margin-bottom: 15px;
+    }
   }
 
   &__subtitle {
     margin: 0;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
     font-weight: 600;
     font-size: 16px;
     color: var(--color_secondary);
@@ -87,10 +101,38 @@
   }
 }
 
-.guarantees  {
+.guarantees {
+  padding-bottom: 70px;
 
   &__item {
     grid-column: span 8;
+    list-style-type: none;
+    counter-reset: num;
+    margin: 0 0 0 26px;
+    padding: 0 0 18px 0;
+    font-size: 16px;
+
+  }
+
+  &__list {
+    position: relative;
+    margin: 0 0 0 0;
+    padding: 0 0 13px 0;
+
+    &::before {
+      content: counter(num) '.';
+      counter-increment: num;
+      display: inline-block;
+      position: absolute;
+      top: 0px;
+      left: -32px;
+      width: 20px;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 180%;
+      color: var(--color_secondary);
+      text-align: right;
+    }
   }
 
   &__descr {
@@ -103,9 +145,26 @@
 
   &__notice {
     grid-column: 1/span 6;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position-x: left;
+    background-position-y: top;
+    background-image: url("./img/parthnership/pen.png");
+
+    @media (min-resolution: 2dppx) {
+      background-image: url("./img/parthnership/pen_2x.png");
+    }
+
+    --gap-garnt: 32px;
+    // width: calc(((100% - var(--gap-garnt) * 5) / 6) * 5 + 4 * var(--gap-garnt)); //ширина текста
+    // padding: calc(((100% - var(--gap-garnt) * 5) / 6) * 1 + 1 * var(--gap-garnt)); // падинг левый
 
     &-descr {
       margin: 0;
+      padding-left: calc(((100% - var(--gap-garnt) * 5) / 6) * 1 + 1 * var(--gap-garnt)); // падинг левый
+      padding-top: 22px;
+      padding-bottom: 22px;
+      // padding-left: 109px;
       font-weight: 400;
       font-size: 24px;
       line-height: 150%;
