@@ -52,7 +52,6 @@ img {
   font-style: normal;
 }
 
-
 body {
   // max-width: 1920px;
   min-width: 320px;
@@ -95,8 +94,6 @@ body {
   overflow: hidden; // если используете на сайте position: sticky - уберите эту настройку
 }
 
-
-
 .list-reset {
   list-style: none;
   margin: 0;
@@ -134,8 +131,6 @@ body {
 //   visibility: hidden;
 //   display: none;
 // }
-
-
 
 .section-title {
   margin: 0;
@@ -254,6 +249,7 @@ body {
     font-size: 24px;
   }
 }
+
 @media (max-width: 576px) {
 
   .container {
@@ -263,7 +259,7 @@ body {
 }
 
 // карточки
- .article {
+.article {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -348,12 +344,9 @@ body {
     color: var(--color_gray);
   }
 
-
-
   &__btn {
     margin-bottom: 2px;
   }
-
 }
 
 @media (max-width: 576px) {
@@ -413,10 +406,6 @@ body {
       &-4 {
         margin-bottom: 9px;
       }
-
-
     }
-
   }
-
 }

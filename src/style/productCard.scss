@@ -1,6 +1,5 @@
 @import '_mixins.scss';
 
-
 .specification {
   grid-template-rows: 327px 375px;
   grid-row-gap: 32px;
@@ -78,7 +77,6 @@
 
       &-mini {
         position: relative;
-        // display: inline-block;
         font-weight: 400;
         font-size: 16px;
         line-height: 130%;
@@ -97,7 +95,6 @@
           background-color: var(--color_primary);
           opacity: 0;
           transition: opacity .3s ease-in-out, color .3s ease-in-out, background-color .3s ease-in-out;
-
         }
 
         &:focus::after {
@@ -106,6 +103,7 @@
 
         @include hover {
           color: var(--color_primary_light);
+
           &::after {
             background-color: var(--color_primary_light);
             opacity: 1;
@@ -120,7 +118,6 @@
             opacity: 1;
           }
         }
-
       }
     }
   }
@@ -152,8 +149,6 @@
       flex-direction: row;
       justify-content: space-between;
       max-width: 526px;
-
-
     }
   }
 
@@ -166,14 +161,11 @@
     --Mr: 2;
     --gap: 32px;
     --thin: 0px;
-
     grid-column: span 6;
 
     &-item {
       display: block;
       font-size: 0;
-      // letter-spacing: -1ex;
-      // margin: 5px 0;
     }
 
     &-span {
@@ -202,11 +194,9 @@
 
       &-value {
         display: inline-block;
-        // padding-left: 3px;
         margin-left: calc(((100% - var(--gap) * var(--m)) / var(--k)) * var(--Kl) + var(--Ml) * var(--gap) + var(--thin));
         width: calc(((100% - var(--gap) * var(--m)) / var(--k)) * var(--Kr) + var(--Mr) * var(--gap) - var(--thin));
         vertical-align: bottom;
-        // letter-spacing: .8px;
         color: var(--color_black);
         white-space: nowrap;
       }
@@ -245,21 +235,9 @@
       --Mr: 2;
       --gap: 32px;
       --thin: 2px;
-
       grid-column: span 4;
-
-      &-span-parametr {
-        // margin-right: calc(((100% - var(--gap) * var(--m)) / var(--k)) * (var(--Kl) * -1) - var(--Ml) * var(--gap));
-        // width: calc(((100% - var(--gap) * var(--m)) / var(--k)) * var(--Kl) + var(--Ml) * var(--gap));
-      }
-
-      &-span-value {
-        // margin-left: calc(((100% - var(--gap) * var(--m)) / var(--k)) * var(--Kl) + var(--Ml) * var(--gap) + var(--thin));
-        // width: calc(((100% - var(--gap) * var(--m)) / var(--k)) * var(--Kr) + var(--Mr) * var(--gap) - var(--thin));
-      }
     }
   }
-
 }
 
 @media(max-width: 992px) {
@@ -295,10 +273,8 @@
       --thin: 2px;
       grid-column: span 6;
       margin-top: -2px;
-
     }
   }
-
 }
 
 @media(max-width: 900px) {
@@ -315,14 +291,12 @@
 
     &-container {
       margin-top: -8px;
-      // padding-top: 0;
-      // padding-bottom: 28px;
     }
 
     &__picture img {
       width: auto;
       max-width: 296px;
-  }
+    }
 
     &__interaction {
       &-title {
@@ -349,15 +323,6 @@
       }
     }
 
-    // &__cartoon {
-    //   grid-column: span 6;
-    //   padding-top: 0;
-    // }
-
-    // &__interaction {
-    //   grid-column: span 6;
-    // }
-
     &__scheme {
       grid-column: span 6;
 
@@ -367,15 +332,6 @@
     }
 
     &__parameters {
-      // --k: 6;
-      // --m: 5;
-      // --Kl: 4;
-      // --Kr: 2;
-      // --Ml: 3;
-      // --Mr: 2;
-      // --gap: 16px;
-      // --thin: 2px;
-      // grid-column: span 6;
       margin-top: -1px;
 
       &-item {
@@ -397,10 +353,7 @@
             display: none;
           }
         }
-
       }
-
     }
   }
-
 }

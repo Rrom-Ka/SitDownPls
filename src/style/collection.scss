@@ -1,5 +1,6 @@
 .collection {
   position: relative;
+
   &::before {
     content: "";
     position: absolute;
@@ -11,6 +12,7 @@
     background-position: center;
     background-size: cover;
     background-image: url("./img/collection/new_collection.jpg");
+
     @media (min-resolution: 2dppx) {
       background-image: url("./img/collection/new_collection_2x.jpg");
     }
@@ -58,14 +60,16 @@
 @media (max-width: 1024px) {
   .collection {
     &::before {
-    background-image: url("./img/collection/new_collection-1024.jpg");
-    @media (min-resolution: 2dppx) {
-      background-image: url("./img/collection/new_collection_2x-1024.jpg");
+      background-image: url("./img/collection/new_collection-1024.jpg");
+
+      @media (min-resolution: 2dppx) {
+        background-image: url("./img/collection/new_collection_2x-1024.jpg");
+      }
     }
-  }
 
     &__container {
-      padding-bottom: 150px;    }
+      padding-bottom: 150px;
+    }
 
     &__descr {
       line-height: 120%;
@@ -77,11 +81,12 @@
 @media (max-width: 768px) {
   .collection {
     &::before {
-    background-image: url("./img/collection/new_collection-768.jpg");
-    @media (min-resolution: 2dppx) {
-      background-image: url("./img/collection/new_collection_2x-768.jpg");
+      background-image: url("./img/collection/new_collection-768.jpg");
+
+      @media (min-resolution: 2dppx) {
+        background-image: url("./img/collection/new_collection_2x-768.jpg");
+      }
     }
-  }
 
     &__container {
       padding-left: 36px;
@@ -93,18 +98,19 @@
   .collection {
     &::before {
       height: 210px;
-    // background-position: top;
-    // background-size: contain;
-    background-image: url("./img/collection/new_collection-320.jpg");
-    @media (min-resolution: 2dppx) {
-      background-image: url("./img/collection/new_collection_2x-320.jpg");
+      // background-position: top;
+      // background-size: contain;
+      background-image: url("./img/collection/new_collection-320.jpg");
+
+      @media (min-resolution: 2dppx) {
+        background-image: url("./img/collection/new_collection_2x-320.jpg");
+      }
     }
-  }
 
     &__container {
       padding-left: 12px;
-    padding-top: 32px;
-    padding-bottom: 50px;
+      padding-top: 32px;
+      padding-bottom: 50px;
     }
 
     &__title {
@@ -119,8 +125,7 @@
 
     &__link {
       width: 100%;
-    text-align: center;
+      text-align: center;
     }
   }
 }
-

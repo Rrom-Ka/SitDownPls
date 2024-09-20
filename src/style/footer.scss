@@ -114,23 +114,18 @@
       @include hover {
         color: var(--color_primary);
         background-color: transparent;
-
       }
 
       &:active {
         color: var(--color_primary_shade);
         background-color: transparent;
-
       }
 
       &-ok {
         margin-right: 14px;
       }
     }
-
-
   }
-
 
   &__bottom {
     justify-content: center;
@@ -146,7 +141,6 @@
     & sup {
       font-size: 100%;
       top: 0;
-
     }
   }
 
@@ -232,7 +226,5 @@
         margin-bottom: 27px;
       }
     }
-
-
   }
 }

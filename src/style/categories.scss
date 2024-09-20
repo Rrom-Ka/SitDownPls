@@ -76,7 +76,6 @@
       @include active_over_bg {
         color: var(--color_primary_shade);
       }
-
     }
 
     &__inner {
@@ -168,16 +167,12 @@
             --path-stroke-color: #fff;
           }
         }
-
-
       }
 
       &-svg {
         width: 22px;
         height: 22px;
       }
-
-
     }
   }
 
@@ -319,22 +314,19 @@
           --path-stroke-color: #A65CF0;
 
           &:focus {
-
-
-              --circle-fill-color: #C998FB;
-              --path-stroke-color: #fff;
+            --circle-fill-color: #C998FB;
+            --path-stroke-color: #fff;
           }
 
           @include hover {
-              --circle-fill-color: #A65CF0;
-              --path-stroke-color: #fff;
-            }
+            --circle-fill-color: #A65CF0;
+            --path-stroke-color: #fff;
+          }
 
           &:active {
-
-              --circle-fill-color: #7033AC;
-              --circle-stroke-color: #7033AC;
-              --path-stroke-color: #fff;
+            --circle-fill-color: #7033AC;
+            --circle-stroke-color: #7033AC;
+            --path-stroke-color: #fff;
           }
         }
       }

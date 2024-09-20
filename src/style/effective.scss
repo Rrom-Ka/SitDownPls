@@ -93,7 +93,6 @@
 
     &__descr {
       margin: 0;
-      // margin-bottom: 39px;
       font-weight: 400;
       font-size: 24px;
       line-height: 138%;
@@ -119,15 +118,7 @@
 
     & .bricket {
       &::before {
-        // content: "";
-        // position: absolute;
-        // top: 0;
-        // left: 0;
-        // width: 100%;
         height: 202px;
-        // background-repeat: no-repeat;
-        // background-position: top;
-        // background-size: cover;
       }
 
       &-1::before {
@@ -146,9 +137,6 @@
         }
       }
     }
-
-
-
 
     .bricket__wrap {
       height: 192px;
