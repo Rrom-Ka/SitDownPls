@@ -72,6 +72,10 @@
 
   .catalog {
 
+    &-container {
+      grid-template-rows: 23px 141px 420px 420px 420px;
+    }
+
     &__title {
       display: inherit;
       order: -1;
@@ -131,10 +135,17 @@
 @media (max-width:576px) {
 
   .catalog {
+    // margin-top: -8px;
+
+    &-container {
+      margin-top: -8px;
+      grid-template-rows: 39px 236px 278px 278px 278px;
+      grid-row-gap: 16px;
+    }
 
     &__pagination {
-      padding-top: 16px;
-      gap: 14px;
+      padding-top: 17px;
+    gap: 17px;
     }
 
     &__item {
