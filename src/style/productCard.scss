@@ -208,6 +208,7 @@
         vertical-align: bottom;
         // letter-spacing: .8px;
         color: var(--color_black);
+        white-space: nowrap;
       }
     }
   }
@@ -317,6 +318,11 @@
       // padding-top: 0;
       // padding-bottom: 28px;
     }
+
+    &__picture img {
+      width: auto;
+      max-width: 296px;
+  }
 
     &__interaction {
       &-title {
