@@ -297,11 +297,13 @@
     grid-area: action;
     justify-self: end;
     justify-content: space-between;
+    align-items: center;
     width: 99px;
     font-size: 0;
 
     &-user {
       position: relative;
+      height: 28px;
       outline: none;
       transition: color .3s ease-in-out;
       color: var(--color_primary);
@@ -331,6 +333,7 @@
     &-basket {
       position: relative;
       display: inline-block;
+      height: 28px;
       outline: none;
       transition: color .3s ease-in-out;
       color: var(--color_primary);
@@ -338,14 +341,13 @@
       &::after {
         content: "0";
         position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        left: -11px;
-        width: 14px;
-        height: 15px;
+        top: 45%;
+        left: -14%;
+        transform: translate(-50%, -50%);
+        padding: 2px 4px 3px 4px;
         font-weight: 700;
         font-size: 10px;
-        line-height: 159%;
+        line-height: 100%;
         border-radius: 100%;
         background-color: var(--color_secondary);
         color: var(--color_light);
