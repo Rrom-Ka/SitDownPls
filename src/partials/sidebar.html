@@ -4,8 +4,7 @@
     <h2 class="filter__title">
       Фильтровать&nbsp;по:
     </h2>
-
-    <div class="filter__checkbox flex">
+    <form action="https://jsonplaceholder.typicode.com/posts" method="post" class="filter__checkbox flex">
       <div class="filter__checkbox-wrap flex">
         <div class="filter__checkbox-color flex">
           <h3 class="filter__subtitle">
@@ -54,15 +53,15 @@
           Цена
         </h3>
         <span class="filter__price-span">от</span>
-        <label for="check__7" class="filter__price-label filter__price-label-1">
+        <label for="check__7" class="filter__price-label filter__price-label-1" aria-label="минимальная цена">
           <input type="text" name="check__7" class="filter__price-input" placeholder="2000" id="check__7">
         </label>
         <span class="filter__price-span">до</span>
-        <label for="check__8" class="filter__price-label">
+        <label for="check__8" class="filter__price-label" aria-label="максимальная цена">
           <input type="text" name="check__8" class="filter__price-input" placeholder="150&nbsp;000" id="check__8">
         </label>
       </div>
-  </div>
+  </form>
   </div>
 
   <div class="bilbord">
