@@ -7,12 +7,12 @@
   }
 
   &__list {
-    grid-template-rows: 511px 405px;
     grid-row-gap: 32px;
   }
 
   &__item {
     display: inherit;
+    width: 100%;
   }
 
   &__item-large {
@@ -24,7 +24,7 @@
   }
 
   & .block {
-    padding: 30px 0 32px 0;
+    padding: 30px 0 31px 0;
     height: 100%;
     border-radius: 10px;
     background-color: var(--color_gray_light);
@@ -39,7 +39,7 @@
 
     &__list {
       align-items: center;
-      margin-bottom: 15px;
+      margin-bottom: 17px;
       padding-left: 30px;
       font-size: 0;
     }
@@ -54,7 +54,7 @@
       vertical-align: text-top;
       font-weight: 400;
       font-size: 14px;
-      line-height: 120%;
+      line-height: 100%;
       color: var(--color_gray);
       outline: none;
       transition: color .3s ease-in-out;
@@ -79,12 +79,11 @@
     }
 
     &__inner {
-      margin-bottom: 33px;
+      margin-bottom: 32px;
     }
 
     &__title {
       margin: 0;
-      // margin-bottom: 33px;
       padding-left: 30px;
       font-weight: 400;
       font-size: 24px;
@@ -96,7 +95,7 @@
     }
 
     &__cartoon {
-      margin-bottom: 24px;
+      margin-bottom: 26px;
     }
 
     &__catalog {
@@ -181,12 +180,8 @@
   }
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1199px) {
   .categories {
-
-    &__list {
-      grid-template-rows: 511px 511px;
-    }
 
     &__item-small {
       grid-column: span 3;
@@ -202,25 +197,22 @@
     }
 
     & .block {
+      min-height: 511px;
       padding-bottom: 31px;
     }
 
     & .block__list {
-      margin-bottom: 8px;
+      margin-bottom: 11px;
     }
 
     & .block-1 .block__list {
-      margin-bottom: 14px;
+      margin-bottom: 17px;
     }
   }
 }
 
 @media (max-width: 992px) {
   .categories {
-
-    &__list {
-      grid-template-rows: 511px 511px 511px;
-    }
 
     &__item-4 {
       order: 2;
@@ -236,7 +228,6 @@
     }
 
     &__list {
-      grid-template-rows: 332px 206px 206px;
       grid-row-gap: 32px;
     }
 
@@ -274,7 +265,8 @@
         & .block__list {
           flex-direction: column;
           align-items: baseline;
-          margin-bottom: 6px;
+          margin-bottom: 5px;
+          row-gap: 4px;
           padding-left: 16px;
         }
 
@@ -298,6 +290,12 @@
 
     & .block {
       padding-bottom: 12px;
+      min-height: 206px;
+
+      &-1 {
+        min-height: 332px;
+        padding-bottom: 12px;
+      }
 
       &__item:not(:last-child) {
         margin-right: 0px;
@@ -308,7 +306,8 @@
 
         &-svg {
           display: inline-block;
-          margin-left: 7px;
+          margin-left: 6px;
+          margin-bottom: -3px;
           --circle-fill-color: transparent;
           --circle-stroke-color: #A65CF0;
           --path-stroke-color: #A65CF0;

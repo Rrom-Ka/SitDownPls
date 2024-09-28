@@ -5,6 +5,7 @@
   flex-direction: column;
   justify-content: space-between;
   grid-row: span 4;
+  margin-bottom: -1px;
 }
 
 .filter {
@@ -28,6 +29,8 @@
 
   &__checkbox {
     flex-direction: column;
+    flex-wrap: wrap;
+    row-gap: 30px;
 
     &-wrap {
       flex-direction: column;
@@ -40,7 +43,7 @@
 
     &-categories {
       flex-direction: column;
-      margin-bottom: 26px;
+      margin-bottom: -4px;
     }
 
     &-label {
@@ -107,6 +110,13 @@
 
     &-subtitle {
       margin-bottom: 5px;
+    }
+
+    &-wrap {
+      align-items: baseline;
+      flex-wrap: wrap;
+      row-gap: 6px;
+      column-gap: 4px;
     }
 
     &-span {
@@ -275,11 +285,12 @@
   }
 }
 
-@media (max-width:1200px) {
+@media (max-width:1199px) {
 
   .sidebar {
     grid-column: span 9;
     grid-row: span 1;
+    margin-bottom: -6px;
   }
 
   .bilbord {
@@ -316,17 +327,22 @@
 @media (max-width:992px) {
   .sidebar {
     grid-column: span 6;
+    margin-bottom: -8px;
   }
 }
 
 
 @media (max-width:576px) {
+  .sidebar {
+    margin-bottom: 15px;
+  }
+
   .filter__checkbox {
     flex-direction: column;
 
     &-wrap {
       margin-right: 0;
-      margin-bottom: 17px;
+      margin-bottom: -13px;
     }
 
     &-color {

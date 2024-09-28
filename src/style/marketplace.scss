@@ -11,17 +11,17 @@
     color: var(--color_black);
   }
 
-  &__container {
-    grid-template-rows: 420px;
-  }
-
   &__item {
     grid-column: span 3;
+  }
+
+  &__article {
+    padding-top: 56px;
   }
 }
 
 
-@media(max-width: 1200px) {
+@media(max-width: 1199px) {
   .marketplace__item-7 {
     display: none;
   }
@@ -30,6 +30,7 @@
 @media(max-width: 992px) {
   .marketplace {
     padding-top: 0;
+    padding-bottom: 70px;
 
     &__item-12 {
       display: none;
@@ -41,8 +42,8 @@
   .marketplace {
     padding-top: 0;
 
-    &__container {
-      grid-template-rows: 278px;
+    &__article {
+      padding-top: 37px;
     }
 
     & .article__cartton-11 {

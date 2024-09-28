@@ -21,7 +21,7 @@
   &__container {
     position: relative;
     padding-top: 153px;
-    padding-bottom: 151px;
+    padding-bottom: 150px;
   }
 
   &__content {
@@ -42,7 +42,7 @@
 
   &__descr {
     margin: 0;
-    margin-bottom: 49px;
+    margin-bottom: 48px;
     width: 100%;
     font-weight: 400;
     font-size: 48px;
@@ -75,7 +75,7 @@
 
     &__descr {
       line-height: 120%;
-      margin-bottom: 49px;
+      margin-bottom: 48px;
     }
   }
 }
@@ -100,8 +100,6 @@
   .collection {
     &::before {
       height: 210px;
-      // background-position: top;
-      // background-size: contain;
       background-image: url("./img/collection/new_collection-320.jpg");
 
       @media (min-resolution: 2dppx) {
@@ -120,7 +118,7 @@
     }
 
     &__descr {
-      margin-bottom: 143px;
+      margin-bottom: 142px;
       max-width: 225px;
       font-size: 16px;
     }

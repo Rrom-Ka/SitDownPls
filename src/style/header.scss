@@ -17,6 +17,7 @@
     position: absolute;
     top: 0;
     background-color: var(--color_gray_light);
+    // height: calc(100% - 233px + 50px);
     height: 50px;
     width: 100%;
     z-index: -1;
@@ -37,10 +38,10 @@
 
   &__phone {
     grid-area: phone;
-    // grid-column: span 2;
     flex-direction: row;
     align-items: center;
     padding: 14px 0;
+    max-width: 189px;
     background-color: transparent;
 
     &-link {
@@ -70,14 +71,12 @@
     &-span {
       font-size: 14px;
       line-height: 100%;
-      white-space: nowrap;
       color: inherit;
     }
   }
 
   &__nav-submenu {
     grid-area: submenu;
-    // grid-column: 6 / span 7;
     justify-self: end;
     padding: 16px 0;
     max-width: 710px;
@@ -86,6 +85,8 @@
     &-list {
       margin-left: auto;
       justify-content: space-between;
+      flex-wrap: wrap;
+      row-gap: 5px;
     }
 
     &-item {
@@ -98,13 +99,11 @@
     &-link {
       position: relative;
       display: inline-block;
-      white-space: nowrap;
       font-size: 14px;
       line-height: 100%;
       color: var(--color_gray);
       outline: none;
       transition: color .3s ease-in-out;
-      // z-index: 2;
 
       @include before_over_bg {
         background-color: var(--color_pink_violet);
@@ -124,11 +123,8 @@
     }
   }
 
-
-
   &__logo {
     grid-area: logo;
-    // grid-column: span 2;
     padding: 32px 0;
     font-size: 0;
 
@@ -139,12 +135,13 @@
 
   &__nav-majormenu {
     grid-area: majormenu;
-    // grid-column: 4 / span 9;
     align-self: center;
 
     &-list {
       justify-content: space-between;
       margin-right: 3px;
+      flex-wrap: wrap;
+      row-gap: 5px;
     }
 
     &-link {
@@ -176,7 +173,6 @@
 
   &__search {
     grid-area: serch;
-    // grid-column: span 10;
 
     &-form {
       position: relative;
@@ -259,7 +255,6 @@
       right: 32px;
       outline: none;
 
-      // transition: all 3s;
       &-use {
         --circle-fill-color: transparent;
         --circle-stroke-color: #A65CF0;
@@ -380,6 +375,8 @@
     padding-top: 20px;
 
     &-list {
+      flex-wrap: wrap;
+      row-gap: 10px;
       color: var(--color_gray);
       list-style-type: '/';
     }
@@ -430,7 +427,19 @@
   }
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1279px) {
+  .header {
+    &__container {
+      grid-template-areas:
+      "phone phone . . submenu submenu submenu submenu submenu submenu submenu submenu"
+      "logo logo logo majormenu majormenu majormenu majormenu majormenu majormenu majormenu majormenu majormenu"
+      "serch serch serch serch serch serch serch serch serch serch action action"
+      "bread bread bread bread bread bread bread bread bread bread bread bread";
+    }
+  }
+}
+
+@media (max-width: 1199px) {
   .header {
     &__container {
       grid-template-areas:
@@ -447,6 +456,7 @@
 
     &::before {
       top: 58px;
+      // height: calc(100% - 291px + 50px);
     }
 
     &__phone {
@@ -474,6 +484,7 @@
 
     &::before {
       top: 59px;
+      // height: calc(100% - 346px + 50px);
     }
 
     &__container {
@@ -551,6 +562,7 @@
 
     &::before {
       top: 0;
+      // height: calc(100% - 281px + 50px);
     }
 
     &::after {
@@ -599,6 +611,10 @@
 
       &-link {
         white-space: nowrap;
+      }
+
+      &-list {
+        flex-wrap: nowrap;
       }
     }
 

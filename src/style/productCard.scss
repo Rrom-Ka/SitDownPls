@@ -1,7 +1,6 @@
 @import '_mixins.scss';
 
 .specification {
-  grid-template-rows: 327px 375px;
   grid-row-gap: 32px;
 
   &-container {
@@ -11,6 +10,7 @@
 
   &__cartoon {
     grid-column: span 6;
+    padding-bottom: 77px;
   }
 
   &__interaction {
@@ -171,7 +171,7 @@
     &-span {
       font-weight: 400;
       font-size: 14px;
-      line-height: 178%;
+      line-height: 179%;
 
       &-parametr {
         display: inline-block;
@@ -198,15 +198,13 @@
         width: calc(((100% - var(--gap) * var(--m)) / var(--k)) * var(--Kr) + var(--Mr) * var(--gap) - var(--thin));
         vertical-align: bottom;
         color: var(--color_black);
-        white-space: nowrap;
       }
     }
   }
 }
 
-@media(max-width: 1200px) {
+@media(max-width: 1199px) {
   .specification {
-    grid-template-rows: 296px 375px;
 
     &-container {
       padding-top: 3px;
@@ -216,6 +214,7 @@
     &__cartoon {
       grid-column: span 5;
       padding-top: 20px;
+      padding-bottom: 70px;
     }
 
     &__interaction {
@@ -242,24 +241,29 @@
 
 @media(max-width: 992px) {
   .specification {
-    grid-template-rows: 298px 297px 326px 377px;
 
     &-container {
       padding-top: 0;
-      // padding-bottom: 28px;
+      padding-bottom: 31px;
     }
 
     &__cartoon {
       grid-column: span 6;
       padding-top: 0;
+      padding-bottom: 49px;
     }
 
     &__interaction {
       grid-column: span 6;
+      margin-bottom: 49px;
     }
 
     &__scheme {
       grid-column: span 5;
+
+      &-content {
+        margin-bottom: 23px;
+      }
     }
 
     &__parameters {
@@ -287,10 +291,15 @@
 
 @media(max-width: 576px) {
   .specification {
-    grid-template-rows: 104px 227px 405px 646px;
 
     &-container {
       margin-top: -8px;
+      padding-bottom: 59px;
+    }
+
+    &__cartoon {
+      margin-bottom: -16px;
+      padding-bottom: 0;
     }
 
     &__picture img {
@@ -299,6 +308,8 @@
     }
 
     &__interaction {
+      margin-bottom: 0;
+
       &-title {
         margin-bottom: 7px;
         font-size: 16px;
