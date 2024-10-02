@@ -19,9 +19,9 @@
     display: flex;
     padding: 30px;
     margin: 0 auto;
-    padding-top: 456px;
+    padding-top: 73%;
     padding-bottom: 31px;
-    max-width: 624px;
+    // max-width: 624px;
     border-radius: 10px;
     background-color: var(--color_gray_light);
     background-position-y: top;
@@ -106,8 +106,9 @@
     }
 
     & .bricket {
-      padding-top: 234px;
-      max-width: 296px;
+      padding-top: 79%;
+      min-height: 456px;
+      // max-width: 296px;
 
       &-1 {
         background-image: url("./img/effective/useful_1-1024.jpg");
@@ -149,7 +150,7 @@
   }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 767px) {
   .effective {
 
     &__list {
